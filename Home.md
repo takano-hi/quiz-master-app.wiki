@@ -1,3 +1,3 @@
 # QuizMaster Wiki
 ## Spec for Test
-- [Util.js](spec-util)
+- [Etc](spec-etc)
